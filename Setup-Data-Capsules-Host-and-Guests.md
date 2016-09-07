@@ -10,7 +10,7 @@ Make sure you have Python 2.7 and [PIP](https://pip.pypa.io/en/stable/) installe
 
 Install [negotiator-guest](https://pypi.python.org/pypi/negotiator-guest) package in guest.
 
-```
+```shell
 $ sudo pip install negotiator-guest
 ```
 
@@ -33,13 +33,13 @@ Alias=negotiator-guest.service
 
 Then enable **negotiator-guest.service** by running following command:
 
-```
+```shell
 $ sudo systemctl enable negotiator-guest.service
 ```
 
 After that, you need to install ```fix-securevol-permissions``` script shown below to ```/usr/lib/negotiator/commands```.
 
-```
+```shell
 #!/bin/bash -e
 
 # fix-securevol-permissions:
