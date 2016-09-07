@@ -53,6 +53,8 @@ udisksctl mount -b /dev/vdb
 chown -R dcuser:dcuser /media/release_spool
 ```
 
+After above step, you need to make sure you save the VM image to use for creating Data Capsules following DC VM image save procedure.
+
 ## Setting Up Hosts
 
 Install [negotiator-host](https://pypi.python.org/pypi/negotiator-host) package in host.
