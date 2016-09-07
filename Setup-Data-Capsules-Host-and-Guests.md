@@ -52,3 +52,18 @@ chown -R dcuser:dcuser /media/secure_volume
 udisksctl mount -b /dev/vdb
 chown -R dcuser:dcuser /media/release_spool
 ```
+
+## Setting Up Hosts
+
+Install [negotiator-host](https://pypi.python.org/pypi/negotiator-host) package in host.
+
+```
+$ sudo pip install negotiator-host
+```
+
+Then you can use [negotiator-cli](https://github.com/milinda/negotiator-cli) to communicate with guest VMs.
+
+## TODO
+
+Improve **negotiator-cli** to create a executable during module installation so that Data Capsules scripts doesn't need to refer to negotiator-cli's full path.
+ 
